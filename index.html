@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bubble Bay Salon Lounge | Ferndale, Randburg</title>
+  <meta name="description" content="Bubble Bay Salon Lounge – luxury nails, beauty and pamper experiences in Ferndale, Randburg. Powered by ZURI NAILS & BEAUTY."/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/27634999673?text=Hi%20Bubble%20Bay%2C%20I%20would%20like%20to%20book%20an%20appointment." 
+     target="_blank" 
+     class="wa-float">
+     <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" />
+  </a>
+
+  <!-- HERO -->
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <span class="bubble">Bubble</span><span class="bay">Bay</span>
+        <span class="tag">Salon Lounge</span>
+      </div>
+      <ul class="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#booking">Book</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-inner">
+      <h1>Exotic Beauty. Effortless Elegance.</h1>
+      <p class="sub">Powered by <strong>ZURI NAILS &amp; BEAUTY</strong></p>
+      <p class="lead">A luxe pamper lounge in the heart of Ferndale—curated nail art, glowing skincare, and serene experiences.</p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" 
+           href="https://wa.me/27634999673?text=Hi%20Bubble%20Bay%2C%20I%20want%20to%20book."
+           target="_blank">
+           WhatsApp: 063 4999 673
+        </a>
+
+        <a class="btn btn-outline" 
+           href="https://wa.me/27829531739?text=Hi%20Bubble%20Bay%2C%20I%20want%20to%20book."
+           target="_blank">
+           WhatsApp: 082 9531 739
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="container about">
+    <div class="panel">
+      <h2>Welcome to Bubble Bay</h2>
+      <p>
+        Step into a sanctuary of style—where artistry meets relaxation. From
+        <em>couture nails</em> to <em>radiant skincare</em>, we craft looks that turn heads and moments that restore calm.
+      </p>
+
+      <ul class="bullets">
+        <li>Signature Gel & Acrylic Sets</li>
+        <li>Luxury Pedicures & Spa Rituals</li>
+        <li>Brow Shaping & Lash Accents</li>
+        <li>Glow Facials & Express Treatments</li>
+      </ul>
+    </div>
+
+    <div class="panel panel-image">
+      <div class="mosaic">
+        <div class="tile t1"></div>
+        <div class="tile t2"></div>
+        <div class="tile t3"></div>
+        <div class="tile t4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="container services">
+    <h2>Curated Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Exotic Nail Art</h3>
+        <p>Luxury gel systems, chrome, 3D accents, hand-painted designs.</p>
+        <span class="pill">From R250</span>
+      </div>
+
+      <div class="card">
+        <h3>Spa Pedicure Lounge</h3>
+        <p>Spa soak, scrub, hydration, scrub & massage.</p>
+        <span class="pill">From R280</span>
+      </div>
+
+      <div class="card">
+        <h3>Brow & Lash</h3>
+        <p>Brow shaping, tinting, lash lifts, lash tint.</p>
+        <span class="pill">From R180</span>
+      </div>
+
+      <div class="card">
+        <h3>Glow Facials</h3>
+        <p>Express, classic, and hydrating facials for radiant skin.</p>
+        <span class="pill">From R350</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="container location">
+    <h2>Find Us</h2>
+    <p><strong>Address:</strong> 22 Harley Street, Ferndale, Randburg, 2194</p>
+    <div class="map-wrap">
+      <iframe 
+        src="https://www.google.com/maps?q=22%20Harley%20Street,%20Ferndale,%20Randburg%202194&output=embed"
+        width="100%" height="360" style="border:0;">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="container booking">
+    <h2>Book or Enquire</h2>
+
+    <div class="grid-2">
+
+      <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" name="name" required>
+        </div>
+
+        <div class="field">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" name="phone" required>
+        </div>
+
+        <div class="field">
+          <label>Service</label>
+          <select name="service">
+            <option value="">Select a service</option>
+            <option>Nail Art</option>
+            <option>Spa Pedicure</option>
+            <option>Brow & Lash</option>
+            <option>Glow Facial</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Message</label>
+          <textarea name="message" rows="4" required></textarea>
+        </div>
+
+        <button class="btn btn-primary">Send Enquiry</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+
+      <div class="enquiry-side">
+        <p><strong>WhatsApp fast-booking:</strong></p>
+        <div class="cta-row">
+          <a class="btn btn-primary"
+             href="https://wa.me/27634999673?text=Hi%20Bubble%20Bay%2C%20I%20want%20to%20book."
+             target="_blank">063 4999 673</a>
+
+          <a class="btn btn-outline"
+             href="https://wa.me/27829531739?text=Hi%20Bubble%20Bay%2C%20I%20want%20to%20book."
+             target="_blank">082 9531 739</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Bubble Bay Salon Lounge • Ferndale, Randburg</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+``
